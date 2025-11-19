@@ -1,9 +1,9 @@
 
-![Logo of the project](https://github.com/Lucasdfg07/Pechinchai-Bot/blob/master/public/logo.jpeg)
+![Logo of the project](https://github.com/touridev/deal-hunter-bot/blob/master/public/logo.jpeg)
 
 
-## Pechinchaki Bot
-Pechinchaki Bot is a chatbot developed to the Mega Hack 2.0 (https://www.megahack.com.br/), to the VTEX challenge. It's a chatbot to advice about news offerts with the clients to negociate a better price and offer to the user a better experience.
+## Deal Hunter Bot
+Deal Hunter Bot is a chatbot developed to the Mega Hack 2.0 (https://www.megahack.com.br/), to the VTEX challenge. It's a chatbot to advice about news offerts with the clients to negociate a better price and offer to the user a better experience.
 
 
 ## Technology 
@@ -52,27 +52,23 @@ Here are the technologies used in this project.
 
 ### Searching by Pechinchaki on telegram, you can find the bot and start asking his commands with "help". Or you can also list his offerts sending "Ofertas".
 
-![Bot conversation](https://github.com/Lucasdfg07/Pechinchai-Bot/blob/master/public/talk1.png)
-![Bot conversation](https://github.com/Lucasdfg07/Pechinchai-Bot/blob/master/public/talk2.png)
+![Bot conversation](https://github.com/touridev/deal-hunter-bot/blob/master/public/talk1.png)
+![Bot conversation](https://github.com/touridev/deal-hunter-bot/blob/master/public/talk2.png)
 
 
 
 ## Links
   - Chatbot on Telegram: https://web.telegram.org/#/im?p=@Pechinchaibot
   
-  - Repository: https://github.com/Lucasdfg07/Pechinchai-Bot
+  - Repository: https://github.com/touridev/deal-hunter-bot
     - In case of sensitive bugs like security vulnerabilities, please contact
-      Lucassiqueiraferandes07@gmail.com directly instead of using issue tracker. We value your effort
+      ftorjob@gmail.com directly instead of using issue tracker. We value your effort
       to improve the security and privacy of this project!
 
   ## Versioning
 
   1.0.0.0
 
-
-  ## Authors
-
-  * **Lucas Siqueira Fernandes** 
 
   Please follow github and join us!
   Thanks to visiting me and good coding!
